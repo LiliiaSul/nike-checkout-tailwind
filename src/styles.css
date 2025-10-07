@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+    --input-bg: #F7F7F7;
+    --size-border-color: #C1C1C1;
+    --main-button: #111111;
+}
