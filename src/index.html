@@ -7,7 +7,7 @@
 </head>
 <body>
 
-<header class="px-4 bg-white border-b border-gray-300">
+<header class="px-4 bg-white border-b border-gray-300 lg:px-[45px]">
     <div class="flex py-4 mx-auto items-center justify-between">
         <svg width="60" height="22" viewBox="0 0 60 22" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M59.6215 0.564999L16.0032 19.1393C12.3858 20.6698 9.34802 21.435 6.89 21.435C4.10733 21.435 2.0899 20.4611 0.837699 18.5132C0.0492763 17.261 -0.182612 15.6726 0.142032 13.7479C0.466676 11.8232 1.32467 9.77099 2.716 7.59123C3.87544 5.82888 5.77693 3.50999 8.42047 0.634565C7.49291 2.11865 6.84362 3.64912 6.4726 5.22597C5.77693 8.19414 6.40303 10.3739 8.3509 11.7652C9.27845 12.4145 10.5538 12.7392 12.1771 12.7392C13.4756 12.7392 14.9365 12.5305 16.5598 12.1131L59.6215 0.564999Z"
@@ -34,11 +34,15 @@
         </nav>
         <div class="flex gap-4 items-center">
             <div class="flex items-center w-[136px] py-1 px-3 bg-(--input-bg) rounded-full focus-within:w-[256px] transition duration-200">
-                <svg class="mr-2" width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M8.25 14.25C11.5637 14.25 14.25 11.5637 14.25 8.25C14.25 4.93629 11.5637 2.25 8.25 2.25C4.93629 2.25 2.25 4.93629 2.25 8.25C2.25 11.5637 4.93629 14.25 8.25 14.25Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M15.75 15.75L12.4875 12.4875" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <svg class="mr-2" width="18" height="18" viewBox="0 0 18 18" fill="none"
+                     xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8.25 14.25C11.5637 14.25 14.25 11.5637 14.25 8.25C14.25 4.93629 11.5637 2.25 8.25 2.25C4.93629 2.25 2.25 4.93629 2.25 8.25C2.25 11.5637 4.93629 14.25 8.25 14.25Z"
+                          stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M15.75 15.75L12.4875 12.4875" stroke="black" stroke-width="1.5" stroke-linecap="round"
+                          stroke-linejoin="round"/>
                 </svg>
-                <input class="w-full text-xs font-medium bg-transparent focus:outline-none placeholder:text-gray-300" type="text" placeholder="Search">
+                <input class="w-full text-xs font-medium bg-transparent focus:outline-none placeholder:text-gray-300"
+                       type="text" placeholder="Search">
             </div>
             <label id="heart">
                 <input class="hidden" type="checkbox">
@@ -57,36 +61,71 @@
                           stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
             </button>
-            <button class="md:hidden">
+            <button id="menu-open" class="md:hidden">
                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M8.3337 12.6686L8.199 12.6823C7.8962 12.7445 7.6687 13.0125 7.6687 13.3337C7.6689 13.6547 7.8962 13.9229 8.199 13.985L8.3337 13.9987H16.6667C17.0339 13.9987 17.3316 13.7008 17.3318 13.3337C17.3318 12.9664 17.034 12.6686 16.6667 12.6686H8.3337ZM3.3337 6.00163L3.199 6.0153C2.8962 6.07747 2.6687 6.34546 2.6687 6.66667C2.6687 6.98788 2.8962 7.25586 3.199 7.31803L3.3337 7.33171H16.6667C17.034 7.33171 17.3318 7.03394 17.3318 6.66667C17.3318 6.2994 17.034 6.00163 16.6667 6.00163H3.3337Z" fill="black"/>
+                    <path d="M8.3337 12.6686L8.199 12.6823C7.8962 12.7445 7.6687 13.0125 7.6687 13.3337C7.6689 13.6547 7.8962 13.9229 8.199 13.985L8.3337 13.9987H16.6667C17.0339 13.9987 17.3316 13.7008 17.3318 13.3337C17.3318 12.9664 17.034 12.6686 16.6667 12.6686H8.3337ZM3.3337 6.00163L3.199 6.0153C2.8962 6.07747 2.6687 6.34546 2.6687 6.66667C2.6687 6.98788 2.8962 7.25586 3.199 7.31803L3.3337 7.33171H16.6667C17.034 7.33171 17.3318 7.03394 17.3318 6.66667C17.3318 6.2994 17.034 6.00163 16.6667 6.00163H3.3337Z"
+                          fill="black"/>
                 </svg>
             </button>
         </div>
     </div>
 </header>
 
-<main class="flex flex-col md:flex-row gap-3 pt-10 px-4 mx-auto bg-white">
-    <div class="grid grid-cols-1 gap-3">
+<aside id="sidebar" class="hidden fixed top-0 right-0 z-10 p-4 w-[179px] bg-white h-full transition-transform duration-300 transform translate-x-full">
+    <header>
+        <button id="menu-close" class="absolute right-4">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12.2548 2.75489C12.5282 2.48153 12.9717 2.48153 13.2451 2.75489C13.5184 3.02826 13.5184 3.47176 13.2451 3.74513L8.9902 8.00001L13.2451 12.2549L13.3349 12.3652C13.514 12.6369 13.4841 13.006 13.2451 13.2451C13.006 13.4842 12.6368 13.5141 12.3652 13.335L12.2548 13.2451L7.99995 8.99021L3.74506 13.2451C3.4717 13.5185 3.0282 13.5185 2.75483 13.2451C2.48146 12.9718 2.48146 12.5282 2.75483 12.2549L7.00971 8.00001L2.75483 3.74513L2.66499 3.63478C2.48589 3.36311 2.51575 2.99397 2.75483 2.75489C2.99391 2.51582 3.36305 2.48595 3.63471 2.66505L3.74506 2.75489L7.99995 7.00978L12.2548 2.75489Z"
+                      fill="black"/>
+            </svg>
+        </button>
+    </header>
+    <nav>
+        <ul class="flex flex-col pt-4 gap-6 text-xs text-black font-medium">
+            <li>
+                <a class="hover:underline" href="#">Men</a>
+            </li>
+            <li>
+                <a class="hover:underline" href="#">Women</a>
+            </li>
+            <li>
+                <a class="hover:underline" href="#">Kids</a>
+            </li>
+            <li>
+                <a class="hover:underline" href="#">Jordan</a>
+            </li>
+            <li>
+                <a class="hover:underline" href="#">Sale</a>
+            </li>
+        </ul>
+    </nav>
+</aside>
+<div id="overlay" class="hidden fixed inset-0 bg-[#B3B3B3]/50 z-9"></div>
+
+
+<main class="grid grid-cols-1 gap-3 pt-10 px-4 bg-white md:grid-cols-[auto_384px] md:grid-rows-[auto_1fr] lg:px-[45px] lg:gap-6">
+    <div>
+        <h2 class="text-black font-bold text-xl">Nike Air Force 1 ‘07</h2>
+        <p class="text-gray-500 font-medium text-xs">Women’s Shoe</p>
+        <p class="pt-3 text-black font-medium text-xs">$115</p>
+    </div>
+    <div class="grid grid-cols-1 gap-3 md:col-[1/2] md:row-[1/3] lg:grid-cols-2 md:self-start">
         <div class="relative after:absolute after:content-['Highly_Rated'] after:top-4 after:left-4 after:px-2 after:py-1 after:bg-white after:text-black after:font-medium after:text-xs after:rounded-full after:bg-[url(assets/icons/star.svg)] after:bg-no-repeat after:bg-[position:8px_center]">
             <img class="w-full" src="./assets/image1.png" alt="Nike">
         </div>
-            <img class="w-full" src="./assets/image2.png" alt="Nike">
-            <img class="w-full" src="./assets/image3.png" alt="Nike">
-            <img class="w-full" src="./assets/image4.png" alt="Nike">
+        <img class="w-full" src="./assets/image2.png" alt="Nike">
+        <img class="w-full" src="./assets/image3.png" alt="Nike">
+        <img class="w-full" src="./assets/image4.png" alt="Nike">
     </div>
     <div class="flex flex-col gap-6">
-        <div>
-            <h2 class="text-black font-bold text-xl">Nike Air Force 1 ‘07</h2>
-            <p class="text-gray-500 font-medium text-xs">Women’s Shoe</p>
-            <p class="pt-3 text-black font-medium text-xs">$115</p>
-        </div>
         <div class="flex gap-2">
             <button>
-                <img class="w-13 h-13 rounded-sm object-cover border border-transparent hover:border-black transition duration-200" src="./assets/image2.png" alt="Nike">
+                <img class="w-13 h-13 rounded-sm object-cover border border-transparent hover:border-black transition duration-200"
+                     src="./assets/image2.png" alt="Nike">
             </button>
             <button>
-                <img class="w-13 h-13 rounded-sm object-cover border border-transparent hover:border-black transition duration-200" src="./assets/black%20shoe.png" alt="Nike">
+                <img class="w-13 h-13 rounded-sm object-cover border border-transparent hover:border-black transition duration-200"
+                     src="./assets/black%20shoe.png" alt="Nike">
             </button>
         </div>
         <div>
@@ -96,84 +135,119 @@
             </div>
             <fieldset aria-label="Choose a size" class="mt-2">
                 <div class="grid grid-cols-3 gap-2">
-                    <label aria-label="EU 33" class="group relative flex items-center justify-center py-[10px] w-[122px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
-                        <input type="radio" name="size" class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
+                    <label aria-label="EU 33"
+                           class="group relative flex items-center justify-center py-[10px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
+                        <input type="radio" name="size"
+                               class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
                         <span class="text-xs font-medium text-black uppercase">EU 33</span>
                     </label>
-                    <label aria-label="EU 33" class="group relative flex items-center justify-center py-[10px] w-[122px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
-                        <input type="radio" name="size" disabled class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
+                    <label aria-label="EU 33"
+                           class="group relative flex items-center justify-center py-[10px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
+                        <input type="radio" name="size" disabled
+                               class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
                         <span class="text-xs font-medium text-(--size-border-color) uppercase">EU 33.5</span>
                     </label>
-                    <label aria-label="EU 33" class="group relative flex items-center justify-center py-[10px] w-[122px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
-                        <input type="radio" name="size" disabled class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
+                    <label aria-label="EU 33"
+                           class="group relative flex items-center justify-center py-[10px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
+                        <input type="radio" name="size" disabled
+                               class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
                         <span class="text-xs font-medium text-(--size-border-color) uppercase">EU 34</span>
                     </label>
-                    <label aria-label="EU 33" class="group relative flex items-center justify-center py-[10px] w-[122px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
-                        <input type="radio" name="size" disabled class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
+                    <label aria-label="EU 33"
+                           class="group relative flex items-center justify-center py-[10px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
+                        <input type="radio" name="size" disabled
+                               class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
                         <span class="text-xs font-medium text-(--size-border-color) uppercase">EU 34.5</span>
                     </label>
-                    <label aria-label="EU 33" class="group relative flex items-center justify-center py-[10px] w-[122px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
-                        <input type="radio" name="size" class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
+                    <label aria-label="EU 33"
+                           class="group relative flex items-center justify-center py-[10px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
+                        <input type="radio" name="size"
+                               class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
                         <span class="text-xs font-medium text-black uppercase">EU 35</span>
                     </label>
-                    <label aria-label="EU 33" class="group relative flex items-center justify-center py-[10px] w-[122px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
-                        <input type="radio" name="size" class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
+                    <label aria-label="EU 33"
+                           class="group relative flex items-center justify-center py-[10px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
+                        <input type="radio" name="size"
+                               class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
                         <span class="text-xs font-medium text-black uppercase">EU 35.5</span>
                     </label>
-                    <label aria-label="EU 33" class="group relative flex items-center justify-center py-[10px] w-[122px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
-                        <input type="radio" name="size" class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
+                    <label aria-label="EU 33"
+                           class="group relative flex items-center justify-center py-[10px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
+                        <input type="radio" name="size"
+                               class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
                         <span class="text-xs font-medium text-black uppercase">EU 36</span>
                     </label>
-                    <label aria-label="EU 33" class="group relative flex items-center justify-center py-[10px] w-[122px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
-                        <input type="radio" name="size" disabled class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
+                    <label aria-label="EU 33"
+                           class="group relative flex items-center justify-center py-[10px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
+                        <input type="radio" name="size" disabled
+                               class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
                         <span class="text-xs font-medium text-(--size-border-color) uppercase">EU 36.5</span>
                     </label>
-                    <label aria-label="EU 33" class="group relative flex items-center justify-center py-[10px] w-[122px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
-                        <input type="radio" name="size" class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
+                    <label aria-label="EU 33"
+                           class="group relative flex items-center justify-center py-[10px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
+                        <input type="radio" name="size"
+                               class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
                         <span class="text-xs font-medium text-black uppercase">EU 37</span>
                     </label>
-                    <label aria-label="EU 33" class="group relative flex items-center justify-center py-[10px] w-[122px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
-                        <input type="radio" name="size" disabled class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
+                    <label aria-label="EU 33"
+                           class="group relative flex items-center justify-center py-[10px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
+                        <input type="radio" name="size" disabled
+                               class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
                         <span class="text-xs font-medium text-(--size-border-color) uppercase">EU 37.5</span>
                     </label>
-                    <label aria-label="EU 33" class="group relative flex items-center justify-center py-[10px] w-[122px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
-                        <input type="radio" name="size" class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
+                    <label aria-label="EU 33"
+                           class="group relative flex items-center justify-center py-[10px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
+                        <input type="radio" name="size"
+                               class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
                         <span class="text-xs font-medium text-black uppercase">EU 38</span>
                     </label>
-                    <label aria-label="EU 33" class="group relative flex items-center justify-center py-[10px] w-[122px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
-                        <input type="radio" name="size" disabled class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
+                    <label aria-label="EU 33"
+                           class="group relative flex items-center justify-center py-[10px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
+                        <input type="radio" name="size" disabled
+                               class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
                         <span class="text-xs font-medium text-(--size-border-color) uppercase">EU 38.5</span>
                     </label>
-                    <label aria-label="EU 33" class="group relative flex items-center justify-center py-[10px] w-[122px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
-                        <input type="radio" name="size" class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
+                    <label aria-label="EU 33"
+                           class="group relative flex items-center justify-center py-[10px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
+                        <input type="radio" name="size"
+                               class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
                         <span class="text-xs font-medium text-black uppercase">EU 39</span>
                     </label>
-                    <label aria-label="EU 33" class="group relative flex items-center justify-center py-[10px] w-[122px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
-                        <input type="radio" name="size" disabled class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
+                    <label aria-label="EU 33"
+                           class="group relative flex items-center justify-center py-[10px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
+                        <input type="radio" name="size" disabled
+                               class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
                         <span class="text-xs font-medium text-(--size-border-color) uppercase">EU 39.5</span>
                     </label>
-                    <label aria-label="EU 33" class="group relative flex items-center justify-center py-[10px] w-[122px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
-                        <input type="radio" name="size" class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
+                    <label aria-label="EU 33"
+                           class="group relative flex items-center justify-center py-[10px] rounded-sm border border-(--size-border-color) bg-white has-disabled:bg-[#F5F5F5] hover:border-black transition duration-200">
+                        <input type="radio" name="size"
+                               class="absolute inset-0 appearance-none focus:outline-none disabled:cursor-not-allowed"/>
                         <span class="text-xs font-medium text-black uppercase">EU 40</span>
                     </label>
                 </div>
             </fieldset>
         </div>
         <div class="flex flex-col gap-2">
-            <button type="submit" class="py-4 bg-(--main-button) text-white font-medium text-xs rounded-[52px]">Add to Bag</button>
-            <label id="favorite" class="flex items-center justify-center space-x-1 py-4 border border-gray-300 font-medium text-xs rounded-[52px]">
+            <button type="submit" class="py-4 bg-(--main-button) text-white font-medium text-xs rounded-[52px] hover:cursor-pointer">Add to
+                Bag
+            </button>
+            <label id="favorite"
+                   class="flex items-center justify-center space-x-1 py-4 border border-gray-300 font-medium text-xs rounded-[52px] hover:cursor-pointer">
                 <input class="hidden" type="checkbox">
                 Favorite
-                <svg class="ml-1" width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <g clip-path="url(#clip0_3_375)">
-                    <path d="M16.13 3.45753C15.7469 3.07428 15.2921 2.77026 14.7915 2.56284C14.2909 2.35542 13.7543 2.24866 13.2125 2.24866C12.6706 2.24866 12.134 2.35542 11.6335 2.56284C11.1329 2.77026 10.678 3.07428 10.295 3.45753L9.49997 4.25253L8.70497 3.45753C7.9312 2.68376 6.88174 2.24906 5.78747 2.24906C4.69319 2.24906 3.64374 2.68376 2.86997 3.45753C2.0962 4.2313 1.6615 5.28075 1.6615 6.37503C1.6615 7.4693 2.0962 8.51876 2.86997 9.29253L3.66497 10.0875L9.49997 15.9225L15.335 10.0875L16.13 9.29253C16.5132 8.90946 16.8172 8.45464 17.0247 7.95404C17.2321 7.45345 17.3388 6.91689 17.3388 6.37503C17.3388 5.83316 17.2321 5.2966 17.0247 4.79601C16.8172 4.29542 16.5132 3.84059 16.13 3.45753V3.45753Z" stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </g>
-                <defs>
-                    <clipPath id="clip0_3_375">
-                        <rect width="18" height="18" fill="white" transform="translate(0.5)"/>
-                    </clipPath>
-                </defs>
-            </svg>
+                <svg class="ml-1" width="19" height="18" viewBox="0 0 19 18" fill="none"
+                     xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_3_375)">
+                        <path d="M16.13 3.45753C15.7469 3.07428 15.2921 2.77026 14.7915 2.56284C14.2909 2.35542 13.7543 2.24866 13.2125 2.24866C12.6706 2.24866 12.134 2.35542 11.6335 2.56284C11.1329 2.77026 10.678 3.07428 10.295 3.45753L9.49997 4.25253L8.70497 3.45753C7.9312 2.68376 6.88174 2.24906 5.78747 2.24906C4.69319 2.24906 3.64374 2.68376 2.86997 3.45753C2.0962 4.2313 1.6615 5.28075 1.6615 6.37503C1.6615 7.4693 2.0962 8.51876 2.86997 9.29253L3.66497 10.0875L9.49997 15.9225L15.335 10.0875L16.13 9.29253C16.5132 8.90946 16.8172 8.45464 17.0247 7.95404C17.2321 7.45345 17.3388 6.91689 17.3388 6.37503C17.3388 5.83316 17.2321 5.2966 17.0247 4.79601C16.8172 4.29542 16.5132 3.84059 16.13 3.45753V3.45753Z"
+                              stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_3_375">
+                            <rect width="18" height="18" fill="white" transform="translate(0.5)"/>
+                        </clipPath>
+                    </defs>
+                </svg>
             </label>
         </div>
         <div class="flex flex-col gap-7">
@@ -181,8 +255,10 @@
                 <h3 class="pb-2 text-black text-xs font-bold">Shipping</h3>
                 <p class="text-black font-medium text-xs">You'll see our shipping options at checkout.</p>
             </div>
-            <div class="w-sm text-black font-medium text-xs">
-                <p>The radiance lives on in the Nike Air Force 1 ’07, the b-ball icon that puts a fresh spin on what you know best: crisp leather, bold colors and the perfect amount of flash to make you shine. A subtle platform gives you just the right amount of height.</p>
+            <div class="text-black font-medium text-xs lg:w-sm">
+                <p>The radiance lives on in the Nike Air Force 1 ’07, the b-ball icon that puts a fresh spin on what you
+                    know best: crisp leather, bold colors and the perfect amount of flash to make you shine. A subtle
+                    platform gives you just the right amount of height.</p>
                 <br>
                 <ul class="list-disc pl-5">
                     <li>Shown: White/White/White/White</li>
