@@ -7,7 +7,7 @@
 </head>
 <body>
 
-<header class="px-4 bg-white border-b border-gray-300 lg:px-[45px]">
+<header class="px-4 bg-white lg:px-[45px] lg:max-w-7xl lg:mx-auto">
     <div class="flex py-4 mx-auto items-center justify-between">
         <svg width="60" height="22" viewBox="0 0 60 22" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M59.6215 0.564999L16.0032 19.1393C12.3858 20.6698 9.34802 21.435 6.89 21.435C4.10733 21.435 2.0899 20.4611 0.837699 18.5132C0.0492763 17.261 -0.182612 15.6726 0.142032 13.7479C0.466676 11.8232 1.32467 9.77099 2.716 7.59123C3.87544 5.82888 5.77693 3.50999 8.42047 0.634565C7.49291 2.11865 6.84362 3.64912 6.4726 5.22597C5.77693 8.19414 6.40303 10.3739 8.3509 11.7652C9.27845 12.4145 10.5538 12.7392 12.1771 12.7392C13.4756 12.7392 14.9365 12.5305 16.5598 12.1131L59.6215 0.564999Z"
@@ -70,6 +70,7 @@
         </div>
     </div>
 </header>
+<div class="w-full border-b border-gray-300"></div>
 
 <aside id="sidebar" class="hidden fixed top-0 right-0 z-10 p-4 w-[179px] bg-white h-full transition-transform duration-300 transform translate-x-full">
     <header>
@@ -103,15 +104,19 @@
 <div id="overlay" class="hidden fixed inset-0 bg-[#B3B3B3]/50 z-9"></div>
 
 
-<main class="grid grid-cols-1 gap-3 pt-10 px-4 bg-white md:grid-cols-[auto_384px] md:grid-rows-[auto_1fr] lg:px-[45px] lg:gap-6">
+<main class="grid grid-cols-1 gap-3 pt-10 px-4 bg-white md:grid-cols-[auto_384px] md:grid-rows-[auto_1fr] lg:gap-6 lg:mx-auto lg:px-[45px] lg:max-w-7xl">
     <div>
         <h2 class="text-black font-bold text-xl">Nike Air Force 1 ‘07</h2>
         <p class="text-gray-500 font-medium text-xs">Women’s Shoe</p>
         <p class="pt-3 text-black font-medium text-xs">$115</p>
     </div>
     <div class="grid grid-cols-1 gap-3 md:col-[1/2] md:row-[1/3] lg:grid-cols-2 md:self-start">
-        <div class="relative after:absolute after:content-['Highly_Rated'] after:top-4 after:left-4 after:px-2 after:py-1 after:bg-white after:text-black after:font-medium after:text-xs after:rounded-full after:bg-[url(assets/icons/star.svg)] after:bg-no-repeat after:bg-[position:8px_center]">
+        <div class="relative">
             <img class="w-full" src="./assets/image1.png" alt="Nike">
+            <div class="absolute top-4 left-4 px-2 py-1 flex items-center gap-1 bg-white text-black font-medium text-xs rounded-full shadow">
+                <img src="./assets/icons/star.svg" alt="star">
+                <span>Highly Rated</span>
+            </div>
         </div>
         <img class="w-full" src="./assets/image2.png" alt="Nike">
         <img class="w-full" src="./assets/image3.png" alt="Nike">
